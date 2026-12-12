@@ -34,5 +34,5 @@ The objective of this project is to demonstrate how data visualization can trans
 **The outcome is a consolidated IPL analytics dashboard that brings tournament performance, individual achievements, and match dynamics together—demonstrating practical skills in data analysis, visual storytelling, and interactive dashboard development.**
 
 **Dashboard Screenshot**
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/IPL_Analysis_Dashboard/blob/main/IPL_Dashboard_Analysis_1_Screenshot.png)
 ![Dashboard]()
