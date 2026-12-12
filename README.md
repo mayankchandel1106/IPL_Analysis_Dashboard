@@ -35,4 +35,4 @@ The objective of this project is to demonstrate how data visualization can trans
 
 **Dashboard Screenshot**
 ![Dashboard](https://github.com/mayankchandel1106/IPL_Analysis_Dashboard/blob/main/IPL_Dashboard_Analysis_1_Screenshot.png)
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/IPL_Analysis_Dashboard/blob/main/IPL_Analysis_Dashboard_Screenshot%20.png)
